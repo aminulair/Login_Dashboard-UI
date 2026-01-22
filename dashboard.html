@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project 2, Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-weight:750;">Fake Admin</div>
+          <div class="small muted">Dashboard UI</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="active" href="#">Overview</a>
+        <a href="#">Users</a>
+        <a href="#">Orders</a>
+        <a href="#">Reports</a>
+        <a href="#">Settings</a>
+      </nav>
+
+      <div class="card p16" style="margin-top: 14px;">
+        <div class="small muted">Plan</div>
+        <div class="row space" style="margin-top: 8px;">
+          <div style="font-weight:750;">Student</div>
+          <span class="badge ok">Active</span>
+        </div>
+        <div class="footer-note">This is a fake widget.</div>
+      </div>
+    </aside>
+
+    <section class="main">
+      <header class="topbar">
+        <div class="row space" style="gap:12px;">
+          <div class="search">
+            <input class="input" type="text" placeholder="Search anything..." />
+            <button class="btn secondary" type="button">Search</button>
+          </div>
+
+          <div class="row" style="gap:10px;">
+            <span class="badge">EN</span>
+            <span class="badge">Notify</span>
+            <span class="badge">Raju</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="row space" style="margin-bottom: 14px;">
+          <div>
+            <h1 class="h1">Overview</h1>
+            <div class="muted small">A layout demo, grid + sticky bars.</div>
+          </div>
+          <div class="row">
+            <button class="btn secondary" type="button">Export</button>
+            <button class="btn" type="button">New</button>
+          </div>
+        </div>
+
+        <section class="grid kpis">
+          <div class="card kpi">
+            <div class="row space">
+              <div class="small muted">Revenue</div>
+              <span class="badge ok">+12%</span>
+            </div>
+            <div class="num">€ 8,240</div>
+            <div class="label2">Last 7 days</div>
+          </div>
+
+          <div class="card kpi">
+            <div class="row space">
+              <div class="small muted">Orders</div>
+              <span class="badge">Daily</span>
+            </div>
+            <div class="num">128</div>
+            <div class="label2">Processed</div>
+          </div>
+
+          <div class="card kpi">
+            <div class="row space">
+              <div class="small muted">Users</div>
+              <span class="badge ok">Online</span>
+            </div>
+            <div class="num">64</div>
+            <div class="label2">Active now</div>
+          </div>
+
+          <div class="card kpi">
+            <div class="row space">
+              <div class="small muted">Issues</div>
+              <span class="badge danger">Hot</span>
+            </div>
+            <div class="num">3</div>
+            <div class="label2">Needs review</div>
+          </div>
+        </section>
+
+        <section class="grid main" style="margin-top: 14px;">
+          <div class="card p20">
+            <div class="row space" style="margin-bottom: 10px;">
+              <h2 class="h2">Recent orders</h2>
+              <span class="badge">This week</span>
+            </div>
+
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Customer</th>
+                  <th>Status</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#1042</td>
+                  <td>Samira</td>
+                  <td><span class="badge ok">Paid</span></td>
+                  <td>€ 72</td>
+                </tr>
+                <tr>
+                  <td>#1041</td>
+                  <td>Ion</td>
+                  <td><span class="badge">Pending</span></td>
+                  <td>€ 44</td>
+                </tr>
+                <tr>
+                  <td>#1040</td>
+                  <td>Mina</td>
+                  <td><span class="badge danger">Failed</span></td>
+                  <td>€ 19</td>
+                </tr>
+                <tr>
+                  <td>#1039</td>
+                  <td>Andrei</td>
+                  <td><span class="badge ok">Paid</span></td>
+                  <td>€ 120</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="footer-note">You’ll style a real table in week 3.</div>
+          </div>
+
+          <div class="stack">
+            <div class="card p20">
+              <div class="row space">
+                <h2 class="h2">Tasks</h2>
+                <span class="badge">Today</span>
+              </div>
+              <div class="hr"></div>
+              <div class="stack">
+                <label class="row" style="gap:10px;">
+                  <input type="checkbox" checked />
+                  <span>Finish login UI</span>
+                </label>
+                <label class="row" style="gap:10px;">
+                  <input type="checkbox" />
+                  <span>Make sidebar sticky</span>
+                </label>
+                <label class="row" style="gap:10px;">
+                  <input type="checkbox" />
+                  <span>Fix mobile layout</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="card p20">
+              <div class="row space">
+                <h2 class="h2">Notes</h2>
+                <span class="badge">UI</span>
+              </div>
+              <p class="muted small" style="margin: 10px 0 0;">
+                Don’t chase fancy. Nail spacing, alignment, and readable typography.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </section>
+  </div>
+</body>
+</html>
